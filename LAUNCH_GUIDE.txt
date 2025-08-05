@@ -1,0 +1,5 @@
+TOTALITY ∞ :: Sovereign Launch Protocol
+
+1. Plug in external SSD
+2. Run: ./install_totality.sh
+3. Use terminal UI or localhost dashboard
